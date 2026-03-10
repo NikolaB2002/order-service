@@ -1,5 +1,6 @@
 package com.microservicespractice.OrderService.dto;
 
+import com.microservicespractice.OrderService.enums.PaymentMethod;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -16,4 +17,5 @@ public class OrderDTO {
     private Instant orderDate;
     private String orderStatus;
     private Long totalAmount;
+    private PaymentMethod paymentMethod;
 }

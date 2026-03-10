@@ -1,4 +1,4 @@
-package com.microservicespractice.OrderService.external;
+package com.microservicespractice.OrderService.external.client;
 
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.http.ResponseEntity;
@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 @FeignClient(name = "PRODUCT-SERVICE/product")
-public interface ProductService {
+public interface ProductClient {
     @PutMapping("/{id}")
     ResponseEntity<Void> reduceProductQuantity(@PathVariable("id") long productId, @RequestParam long productQuantity);
 }

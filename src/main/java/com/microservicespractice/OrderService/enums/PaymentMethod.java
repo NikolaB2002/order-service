@@ -3,5 +3,7 @@ package com.microservicespractice.OrderService.enums;
 public enum PaymentMethod {
     CASH,
     PAYPAL,
-    CARD
+    DEBIT_CARD,
+    CREDIT_CARD,
+    APPLE_PAY
 }
